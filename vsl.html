@@ -6,22 +6,32 @@
 .buy{cursor:pointer;width:100%;font:600 19px "Segoe UI",sans-serif;border:0;max-width:480px;margin:18px auto 8px}
 .action{text-align:center}.action small{display:block}.action a{display:inline-block;margin-top:10px;font-size:16px}.offer{scroll-margin:20px}
 dialog{max-width:min(450px,94vw);border:0;border-radius:20px;padding:26px;background:#faf8f3;color:#193f36}dialog::backdrop{background:#0e271fc2}dialog h2{font-size:33px}dialog ul{padding-left:20px}dialog p{padding:14px;background:#e5ecdf;border-radius:12px}dialog button{cursor:pointer;border:0;font:inherit;background:none;text-decoration:underline;color:inherit;width:100%;padding:10px}
+
+.offer.bundle{display:grid;grid-template-columns:minmax(170px,32%) 1fr;align-items:center;gap:7%;padding:5%;text-align:left;background:linear-gradient(120deg,#e7e7d8,#f2f4eb);border:1px solid #d7dfcf}
+.bundle img{width:93%;max-width:265px;justify-self:center;box-shadow:1px 1px 0 #c7beaa,4px 3px 0 #f1e8db,7px 5px 0 #aaa68f,12px 18px 22px #1d322232;transform:rotate(-3deg);border-radius:3px}
+.bundle .buy{margin-left:0}.bundle h2{margin:12px 0}.bundle p{margin:12px 0}
+.amount{font:normal 42px Georgia;color:#163e35;display:inline-block;margin-right:10px}
+.action .price{margin:12px 0 0}.action .buy{margin-top:10px}
+.bill{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:16px 0;padding-top:12px;border-top:1px solid #c2d3c2}
+.bill b{font-size:26px}.lineitem{display:flex;align-items:center;gap:15px;margin:14px 0}.lineitem img{width:68px;border-radius:4px}
+dialog{max-height:90dvh;overflow:auto}dialog .unavailable{display:block;text-align:center;border-radius:12px;color:#fff;background:#51655d;padding:14px;margin-top:18px;font-size:16px}
+@media(max-width:640px){.offer.bundle{display:flex;flex-direction:column;gap:25px;padding:30px 18px 18px;text-align:center}.bundle img{width:49%}.bundle .buy{margin-inline:auto}.bundle h2{font-size:31px}.amount{font-size:36px}}
 </style>
 <header><strong>pilates <i>zu Hause</i></strong><a href="index.html" id="back">← Zum Quiz</a></header>
-<main><div class="hero"><div class="intro"><div class="tag">Pilates für Frauen ab 50</div><h1>Wenn der Tag voll ist, <i>fang klein an.</i></h1><p>Entdecke sechs Pilates-Übungen für zu Hause – im Sitzen, im Stehen und auf der Matte.</p><div class="action"><button class="cta buy" type="button">Jetzt kaufen　→</button><small>Einmalzahlung · Kein Abo · 30 Tage Geld-zurück-Garantie</small><a href="#programm">Was ist enthalten? ↓</a></div></div>
+<main><div class="hero"><div class="intro"><div class="tag">Pilates für Frauen ab 50</div><h1>Wenn der Tag voll ist, <i>fang klein an.</i></h1><p>Entdecke sechs Pilates-Übungen für zu Hause – im Sitzen, im Stehen und auf der Matte.</p><div class="action"><button class="cta buy" type="button">Jetzt kaufen · 19 €　→</button><small>Einmalzahlung · Kein Abo · 30 Tage Geld-zurück-Garantie</small><a href="#programm">Was ist enthalten? ↓</a></div></div>
 <div class="media"><video playsinline preload="none" poster="poster.jpg?v=3" src="pilates.mp4?v=3" aria-label="Pilates zu Hause mit deutschen Untertiteln"></video><button class="play">▶　Video starten · 0:36</button></div></div>
 <div id="programm" class="tag">Das ist dabei</div><h2>Eine Stunde, die auf dich wartet.</h2>
 <div class="items"><section><img src="kurs.jpg" alt="Pilates zu Hause mit dem Tablet"><div class="tag">Videokurs</div><h3>Pilates zum Mitmachen</h3><p>Starte eine aufgezeichnete Stunde, wenn du Zeit hast. Halte das Video an und wiederhole eine Bewegung, so oft du möchtest.</p></section>
 <section><img src="start.jpg" alt="Matte und Handtuch"><div class="tag">Bonus 01 · PDF</div><h3>In Ruhe aufwärmen</h3><p>Mit kurzen Aufwärmroutinen bereitest du dich auf die Stunde vor. Leg dir den Leitfaden direkt neben die Matte.</p></section>
 <section><img src="alltag.jpg" alt="Obst, Tee und ein Notizbuch"><div class="tag">Bonus 02 · PDF</div><h3>Ideen für deinen Alltag</h3><p>Entdecke Anregungen für deine Ernährung und kleine Gewohnheiten, die sich mit deinem Tagesablauf verbinden lassen.</p></section></div>
-<div class="offer"><div class="tag">Das Gesamtpaket</div><h2>Einmal zahlen, ohne Abo.</h2><p>Videokurs und beide PDF-Ratgeber inklusive.<br>30 Tage Geld-zurück-Garantie.</p><button class="cta buy" type="button">Jetzt kaufen　→</button><small>Vorschau · Noch keine Zahlung möglich</small></div>
+<div class="offer bundle"><img src="pilates-ab-50.png" alt="Pilates zu Hause ab 50 – Dein Einstieg in mehr Bewegung"><div><div class="tag">Das Gesamtpaket</div><h2>Pilates zu Hause ab 50</h2><p>Videokurs zum Mitmachen und zwei PDF-Ratgeber für deine Aufwärmroutine und deinen Alltag.</p><div><span class="amount">19 €</span> einmalig · kein Abo</div><button class="cta buy" type="button">Jetzt kaufen · 19 €　→</button><small>30 Tage Geld-zurück-Garantie · Checkout-Vorschau</small></div></div>
 <h2>Häufige Fragen</h2>
 <details><summary>Muss ich zu einer festen Uhrzeit dabei sein?</summary><p>Nein. Die Stunden sind aufgezeichnet. Du entscheidest selbst, wann du startest und wann du eine Pause machst.</p></details>
 <details><summary>Was mache ich, wenn ich nur wenig Zeit habe?</summary><p>Schau dir zunächst eine Bewegung an. Du kannst das Video anhalten und später an derselben Stelle weitermachen.</p></details>
 <details><summary>Was bekomme ich zusätzlich zum Kurs?</summary><p>Du bekommst zwei digitale Ratgeber als PDF – einen zum Aufwärmen und einen mit Tipps für Ernährung und Gewohnheiten.</p></details>
 <details><summary>Entstehen monatliche Kosten?</summary><p>Für das Programm ist eine einmalige Zahlung vorgesehen. Es gibt kein monatliches Abo.</p></details>
 <footer><a href="#top" onclick="window.scrollTo(0,0)">Zurück zum Video ↑</a></footer></main>
-<dialog aria-labelledby="order"><div class="tag">Vorschau · Keine Bestellung</div><h2 id="order">Deine Bestellübersicht</h2><b>Pilates zu Hause für Frauen ab 50</b><ul><li>Videokurs zum Mitmachen</li><li>PDF mit Aufwärmroutinen</li><li>PDF mit Alltagstipps</li></ul><p>Einmalzahlung · Kein Abo<br>30 Tage Geld-zurück-Garantie</p><small>Der Preis steht noch nicht fest. In dieser Vorschau kannst du noch nichts kaufen.</small><button onclick="this.closest('dialog').close()">Zurück zum Programm</button></dialog>
+<dialog aria-labelledby="order"><div class="tag">Checkout · Vorschau</div><h2 id="order">Deine Bestellung</h2><div class="lineitem"><img src="pilates-ab-50.png" alt="Pilates zu Hause ab 50 – Dein Einstieg in mehr Bewegung"><b>Pilates zu Hause ab 50</b></div><ul><li>Videokurs zum Mitmachen</li><li>PDF mit Aufwärmroutinen</li><li>PDF mit Alltagstipps</li></ul><div class="bill">Gesamtbetrag <b>19,00 €</b></div><small>Einmalzahlung · Kein Abo<br>30 Tage Geld-zurück-Garantie</small><div class="unavailable">Zahlung noch nicht freigeschaltet</div><button onclick="this.closest('dialog').close()">Zurück zum Programm</button></dialog>
 <script>
 document.querySelectorAll('.buy').forEach(b=>b.onclick=()=>{v.pause();document.querySelector('dialog').showModal()})
 
