@@ -55,14 +55,29 @@ dialog{max-height:90dvh;overflow:auto}dialog .unavailable{display:block;text-ali
 .dock{display:block;position:fixed;inset:auto 0 0;z-index:30;background:#fffdf8;padding:9px 16px calc(9px + env(safe-area-inset-bottom));box-shadow:0 -4px 20px #18382515}
 .dock .cta.buy{margin:0 auto;width:100%;max-width:480px;min-height:50px}
 footer{margin-bottom:calc(110px + env(safe-area-inset-bottom))}
-}}</style>
+}}#vsl{
+.reader{margin:40px auto;background:#f1e9dd;border-radius:22px;padding:clamp(16px,4vw,44px)}
+.reader .pages,.links{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:18px 0}
+.reader .pages button,footer .links button{background:white;color:#174936;border:1px solid #bdcbbf;border-radius:30px;padding:11px 15px;width:auto;font:600 15px/1.4 system-ui;cursor:pointer;margin:0}
+.reader .pages button[aria-pressed=true]{color:white;background:#1d503e}
+.reader .leaf{background:#fffefa;padding:clamp(18px,4vw,42px);max-width:650px;margin:auto;border-radius:4px 16px 16px 4px;border-left:6px solid #b87450;box-shadow:0 9px 24px #49362112;text-align:left}
+.leaf li,.bundle li{padding:5px 0}
+.leaf ol{padding-left:22px}
+.bundle ul{list-style:none;text-align:left;padding:0;margin:16px auto;max-width:365px}
+.bundle li{display:flex;gap:10px;font-size:16px}
+.bundle li:before{content:"✓";color:#286847;font-weight:bold}
+.perks .chosen{box-shadow:inset 0 -4px #ae5a37;background:#f7e9da}
+.perks .chosen b:before{content:"DEIN ZIEL";display:block;font:700 11px system-ui;letter-spacing:1px;color:#944329;margin-bottom:5px}
+footer .info{max-width:580px;margin:auto;font-size:16px}
+footer .links button[aria-expanded=true]{background:#214c3c;color:white}
+}</style>
 <header><strong>pilates <i>zu Hause</i></strong><small>Für Frauen ab 50</small></header><main></main><template id="landing"><div id="vsl"><div class="hero"><div class="intro"><div class="tag">Pilates für Frauen ab 50</div><h2>Mehr Beweglichkeit ab 50 – <i>mit Pilates zu Hause.</i></h2><p>Entdecke sechs Pilates-Übungen für zu Hause – im Sitzen, im Stehen und auf der Matte.</p><div class="action"><button class="cta buy" type="button">Jetzt kaufen · 19 €　→</button><small>Einmalzahlung · Kein Abo · 30 Tage Geld-zurück-Garantie</small><a href="#programm">Was ist enthalten? ↓</a></div></div>
 <div class="media" id="film"><video playsinline preload="none" poster="poster.jpg?v=3" src="pilates.mp4?v=3" aria-label="Pilates zu Hause mit deutschen Untertiteln"></video><button class="play">▶　Video starten · 0:36</button></div></div>
 <h2>Was dir Pilates im Alltag bringen kann</h2><div class="perks"><div><img src="img/fit2.webp" alt=""><b>Beweglicher werden</b></div><div><img src="img/fit14.webp" alt=""><b>Die Körpermitte stärken</b></div><div><img src="img/fit25.webp" alt=""><b>Im eigenen Tempo üben</b></div><div><img src="img/fit30.webp" alt=""><b>Sich im Alltag wohler fühlen</b></div></div><div id="programm" class="tag">Das ist dabei</div><h2>Dein Videokurs mit zwei Ratgebern</h2>
 <div class="items"><section><img src="kurs.jpg" alt="Pilates zu Hause mit dem Tablet"><div class="tag">Videokurs</div><h3>Pilates zum Mitmachen</h3><p>Starte eine aufgezeichnete Stunde, wenn du Zeit hast. Halte das Video an und wiederhole eine Bewegung, so oft du möchtest.</p></section>
 <section><img src="start.jpg" alt="Matte und Handtuch"><div class="tag">Bonus 01 · PDF</div><h3>In Ruhe aufwärmen</h3><p>Mit kurzen Aufwärmroutinen bereitest du dich auf die Stunde vor. Leg dir den Leitfaden direkt neben die Matte.</p></section>
 <section><img src="alltag.jpg" alt="Obst, Tee und ein Notizbuch"><div class="tag">Bonus 02 · PDF</div><h3>Ideen für deinen Alltag</h3><p>Entdecke Anregungen für deine Ernährung und kleine Gewohnheiten, die sich mit deinem Tagesablauf verbinden lassen.</p></section></div>
-<div class="offer bundle"><img src="img/Paket.webp" alt="Pilates zu Hause ab 50 – Dein Einstieg in mehr Bewegung"><div><div class="tag">Das Gesamtpaket</div><h2>Pilates zu Hause ab 50</h2><p>Videokurs zum Mitmachen und zwei PDF-Ratgeber für deine Aufwärmroutine und deinen Alltag.</p><div><span class="amount">19 €</span> einmalig · kein Abo</div><button class="cta buy" type="button">Jetzt kaufen · 19 €　→</button><small>30 Tage Geld-zurück-Garantie · Checkout-Vorschau</small></div></div>
+<div class="reader"><div class="tag">Leseprobe · Beispielseiten</div><h2>Ein Blick ins Programm</h2><div class="pages"><button type="button" aria-pressed="true">Wochenplan</button><button type="button" aria-pressed="false">Aufwärmen</button><button type="button" aria-pressed="false">Alltagstipps</button></div><div class="leaf" aria-live="polite"></div></div><div class="offer bundle"><img src="img/Paket.webp" alt="Pilates zu Hause ab 50 – Dein Einstieg in mehr Bewegung"><div><div class="tag">Das Gesamtpaket</div><h2>Pilates zu Hause ab 50</h2><ul><li>Videokurs zum Mitmachen</li><li>Aufwärmroutinen als PDF</li><li>PDF mit Tipps für Ernährung und Alltag</li><li>Üben in deinem eigenen Tempo</li><li>30 Tage Geld-zurück-Garantie</li></ul><div><span class="amount">19 €</span> für alles · einmalig · kein Abo</div><button class="cta buy" type="button">Jetzt kaufen · 19 €　→</button><small>30 Tage Geld-zurück-Garantie · Checkout-Vorschau</small></div></div>
 <div class="promise"><strong>30<span>TAGE</span></strong><b>Geld-zurück-<wbr>Garantie</b></div><h2>Häufige Fragen</h2><details><summary>Kann ich ohne Vorkenntnisse starten?</summary><p>Ja. Schau dir die Bewegung zuerst in Ruhe an und mach dann in deinem Tempo mit.</p></details>
 <details><summary>Was brauche ich für die Übungen?</summary><p>Für die Übungen am Boden empfiehlt sich eine rutschfeste Matte. Für die Übungen im Sitzen kannst du einen stabilen Stuhl nutzen.</p></details>
 <details><summary>Wie viele Einheiten gibt es und wie lange dauern sie?</summary><p>Im Video siehst du sechs Übungen. Die genaue Anzahl und Dauer der Kurseinheiten stehen noch nicht fest.</p></details>
@@ -70,7 +85,7 @@ footer{margin-bottom:calc(110px + env(safe-area-inset-bottom))}
 <details><summary>Wie erhalte ich Zugang zum Kurs?</summary><p>Der Kurs und beide Ratgeber sind digital. Die Angaben zur Freischaltung und zur Zugangsdauer folgen vor Verkaufsstart.</p></details>
 <details><summary>Kann ich auf dem Handy mitmachen?</summary><p>Diese Vorschau kannst du direkt im mobilen Browser abspielen. Die PDFs lassen sich auch auf dem Handy lesen.</p></details>
 <details><summary>Ist das ein Abo?</summary><p>Nein. Du zahlst einmalig 19 € für den Videokurs und beide PDF-Ratgeber.</p></details>
-<details><summary>Wie funktioniert die Geld-zurück-Garantie?</summary><p>Die Garantie gilt für 30 Tage. Die genauen Bedingungen und den Weg zur Erstattung ergänzen wir vor Verkaufsstart.</p></details><div class="dock"><button class="cta buy" type="button">Jetzt kaufen · 19 € →</button></div><footer><a href="#film">Zurück zum Video ↑</a></footer>
+<details><summary>Wie funktioniert die Geld-zurück-Garantie?</summary><p>Die Garantie gilt für 30 Tage. Die genauen Bedingungen und den Weg zur Erstattung ergänzen wir vor Verkaufsstart.</p></details><div class="dock"><button class="cta buy" type="button">Jetzt kaufen · 19 € →</button></div><footer><a href="#film">Zurück zum Video ↑</a><div class="links"><button type="button" aria-expanded="false">Impressum</button><button type="button" aria-expanded="false">Datenschutz</button><button type="button" aria-expanded="false">Widerrufsrecht</button><button type="button" aria-expanded="false">AGB</button><button type="button" aria-expanded="false">Kontakt</button></div><p class="info" aria-live="polite"></p><small>Vorschau · Noch kein Kauf möglich</small></footer>
 <dialog aria-labelledby="order"><div class="tag">Checkout · Vorschau</div><h2 id="order">Deine Bestellung</h2><div class="lineitem"><img src="img/pilates-ab-50.webp" alt="Pilates zu Hause ab 50 – Dein Einstieg in mehr Bewegung"><b>Pilates zu Hause ab 50</b></div><ul><li>Videokurs zum Mitmachen</li><li>PDF mit Aufwärmroutinen</li><li>PDF mit Alltagstipps</li></ul><div class="bill">Gesamtbetrag <b>19,00 €</b></div><small>Einmalzahlung · Kein Abo<br>30 Tage Geld-zurück-Garantie</small><div class="unavailable">Zahlung noch nicht freigeschaltet</div><button onclick="this.closest('dialog').close()">Zurück zum Programm</button></dialog>
 </div></template>
 <script>
@@ -114,6 +129,34 @@ function analyze(k){frame(12+k,'<div class="tag">Deine Auswertung</div><h1 tabin
 function result(){let focus=a[2].map(i=>qs[2][2][i]).join(', ');frame(14,'<div class="tag">Dein persönlicher Vorschlag</div><h1 tabindex="-1">'+'Deine erste Pilates-Woche'+'</h1><p>'+selectedText(1,['Beweglichkeit','Kraft in der Körpermitte','Aktiver Alltag','Entspannung'])+'</p><div class="note"><b>'+get(5,['Mittwoch','Dienstag und Freitag','Montag, Mittwoch und Samstag'])+'</b><br>'+selectedText(6,['Morgens','Mittags','Abends','Je nach Tagesablauf'],', ')+' · '+pick(4)+'<br>'+selectedText(7,undefined,', ')+' · '+get(8,['Ruhiges Tempo','Fließende Übergänge','Zügiges Tempo'])+'</div><p>'+get(3,['Lerne zuerst eine Bewegung in Ruhe kennen.','Knüpfe an eine vertraute Übung an.','Verbinde vertraute Übungen zu einer Folge.'])+' '+(focus==='Noch offen'?'Probiere verschiedene Schwerpunkte aus.':'Dein Fokus für diese Woche – <b>'+focus+'</b>.')+'</p><p>'+selectedText(9,['Reserviere dir ein kurzes Zeitfenster im Kalender.','Lege vorab fest, mit welchem Video du beginnst.','Hake nach dem Üben jeden Termin ab.','Passe deine Termine jede Woche neu an.'],' ')+'</p><button class="cta" onclick="start()">▶　Einführung ansehen</button><p><small>Im Video erfährst du, wie du mit dem Programm zu Hause starten kannst.</small></p><nav><button class="plain" onclick="render()">← Zurück</button><button class="plain" onclick="n=0;a=[];render()">Neu starten</button></nav>');mountFilm()}
 function mountFilm(){
  main.append(document.querySelector('#landing').content.cloneNode(true))
+{
+const root=main.querySelector("#vsl"),one=q=>root.querySelector(q),all=q=>Array.from(root.querySelectorAll(q))
+const pages=[["Wochenplan","Deine erste Woche","Plane deine Zeit für Pilates genauso konkret wie eine Verabredung.",["Wähle einen Tag und eine Uhrzeit, die zu deinem Alltag passen.","Lege vorab fest, wo du üben möchtest.","Notiere danach, was gut geklappt hat und was du beim nächsten Mal ändern möchtest."]],["Aufwärmen","Bevor du loslegst","Nimm dir einen Moment, um deinen Übungsplatz vorzubereiten.",["Räume so viel Platz frei, dass du die Arme ausbreiten kannst.","Stelle den Bildschirm so auf, dass du die Bewegungen gut siehst.","Schau dir die erste Bewegung in Ruhe an, bevor du mitmachst."]],["Alltagstipps","Eine Gewohnheit, die zu dir passt","Verbinde etwas Neues mit etwas, das du ohnehin jeden Tag tust.",["Wähle einen festen Moment, etwa nach dem Frühstück.","Fülle dein Wasserglas und lege deine Matte bereit.","Prüfe am Ende der Woche, ob dieser Zeitpunkt für dich funktioniert."]]],notes=[["Impressum","Die Angaben zum Anbieter und zur Geschäftsanschrift werden vor Verkaufsstart ergänzt."],["Datenschutz","Die Quizantworten bleiben in diesem Browserfenster. Die Vorschau wird über GitHub Pages bereitgestellt. Die vollständigen Datenschutzhinweise folgen vor Verkaufsstart."],["Widerrufsrecht","In dieser Vorschau ist kein Kauf möglich. Die Widerrufsbelehrung für digitale Inhalte folgt vor Verkaufsstart."],["AGB","Die Vertragsbedingungen für den digitalen Kurs werden vor Verkaufsstart ergänzt."],["Kontakt","Die Kontaktadresse für Fragen zum Kurs und zur Bestellung folgt vor Verkaufsstart."]]
+function openPage(i){
+const [,title,desc,steps]=pages[i]
+one('.leaf').innerHTML='<div class="tag">Pilates zu Hause · 0'+(i+1)+' / 03</div><h3>'+title+'</h3><p>'+desc+'</p><ol>'+steps.map(t=>'<li>'+t+'</li>').join('')+'</ol>'
+all('.pages button').forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
+}
+all('.pages button').forEach((b,i)=>b.onclick=()=>openPage(i))
+all('.links button').forEach((b,i)=>b.onclick=()=>{
+const show=b.getAttribute('aria-expanded')!=='true'
+all('.links button').forEach(x=>x.setAttribute('aria-expanded',String(show&&x===b)))
+one('.info').textContent=show?notes[i][1]:''
+if(show)one('.info').scrollIntoView({block:'center'})
+})
+
+const goals=a[1],cards=all('.perks > div'),order=[0,1,3,2]
+one('.intro h2').textContent=goals.length>1?'Deine Ziele, dein Rhythmus – Pilates für zu Hause':['Mehr Beweglichkeit für deinen Alltag','Pilates für eine starke Körpermitte','Mehr Bewegung in deinem Alltag','Mit Pilates zur Ruhe kommen'][goals[0]]
+one('.intro p').textContent='Dein Fokus: '+selectedText(1,['Beweglichkeit','Körpermitte','mehr Bewegung','Entspannung'],', ')+'. Du hast '+pick(4)+' eingeplant. Schau dir die sechs Übungen an und wähle eine für deinen Einstieg.'
+cards[2].querySelector('b').textContent='In Ruhe abschalten'
+cards[3].querySelector('b').textContent='Mehr Bewegung in den Alltag bringen'
+goals.forEach(g=>cards[order[g]].classList.add('chosen'))
+one('.perks').append(...cards.filter(c=>c.classList.contains('chosen')),...cards.filter(c=>!c.classList.contains('chosen')))
+pages[0][3][0]='Dein Vorschlag für diese Woche: '+get(5,['Mittwoch','Dienstag und Freitag','Montag, Mittwoch und Samstag'])+' · '+pick(4)+' pro Termin.'
+openPage([1,2,0][a[11][0]])
+
+}
+
  const v=main.querySelector('video'),btn=main.querySelector('.play')
  main.querySelectorAll('.buy').forEach(b=>b.onclick=()=>{v.pause();main.querySelector('dialog').showModal()})
  btn.onclick=start
