@@ -70,6 +70,39 @@ footer{margin-bottom:calc(110px + env(safe-area-inset-bottom))}
 .perks .chosen b:before{content:"DEIN ZIEL";display:block;font:700 11px system-ui;letter-spacing:1px;color:#944329;margin-bottom:5px}
 footer .info{max-width:580px;margin:auto;font-size:16px}
 footer .links button[aria-expanded=true]{background:#214c3c;color:white}
+}
+.profile .stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0}
+.stats div{background:#ecefe5;border-radius:14px;padding:12px;font-size:16px;animation:enter .45s ease-out both}
+.stats div:nth-child(2){animation-delay:.1s}
+.stats div:last-child{grid-column:1/-1;animation-delay:.2s}
+.stats span{display:block;color:#52675b;font-size:14px;margin-bottom:3px}
+.profile h1{font-size:clamp(31px,3.6vw,46px);margin:12px 0}
+.weekbox{background:white;border:1px solid #d6ded5;padding:14px;border-radius:18px}
+.weekbox small{display:block;color:#53675c}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin:12px 0}
+.week button{flex-direction:column;justify-content:center;padding:7px 0;gap:4px;min-width:0;border-radius:12px;background:#f5f6f0;font-size:15px}
+.week button:after{content:"·";line-height:1}
+.week button[aria-pressed=true]{background:#185845;color:white}
+.week button[aria-pressed=true]:after{content:"✓";animation:enter .25s ease-out}
+.weekbox output{font-size:16px;color:#185845;font-weight:600}
+.profile section>p{margin:10px 0;font-size:16px}
+.scan{height:9px;overflow:hidden;border-radius:12px;background:#e1e6dc}
+.scan div{height:100%;background:#286753;animation:fill 1.2s linear both;transform-origin:left}
+.scan .half{width:50%}
+.scan .full{animation-name:finish}
+@keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes finish{from{transform:scaleX(.5)}to{transform:scaleX(1)}}
+@media(max-width:780px){.profile figure{display:none}.weekbox{padding:10px}.week{gap:3px}.profile{padding-bottom:78px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
+#vsl{
+.compare{margin:48px auto;max-width:850px}
+.compare table{border-collapse:separate;border-spacing:0;width:100%;table-layout:fixed;font:17px/1.45 system-ui;text-align:left;hyphens:auto;overflow-wrap:anywhere}
+.compare th,.compare td{padding:16px;border-bottom:1px solid #d6dfd5;vertical-align:top;background:white}
+.compare th{background:#eee8de;border-radius:16px 0 0 0}
+.compare td:last-child{background:#e6efe5;color:#174b39;font-weight:600}
+.compare th:last-child{background:#195541;color:white;border-radius:0 16px 0 0}
+.compare td small{display:block;font-size:14px;color:#586b61;margin-bottom:4px}
+@media(max-width:550px){.compare th,.compare td{padding:12px 9px;font-size:15px}}
 }</style>
 <header><strong>pilates <i>zu Hause</i></strong><small>Für Frauen ab 50</small></header><main></main><template id="landing"><div id="vsl"><div class="hero"><div class="intro"><div class="tag">Pilates für Frauen ab 50</div><h2>Mehr Beweglichkeit ab 50 – <i>mit Pilates zu Hause.</i></h2><p>Entdecke sechs Pilates-Übungen für zu Hause – im Sitzen, im Stehen und auf der Matte.</p><div class="action"><button class="cta buy" type="button">Jetzt kaufen · 19 €　→</button><small>Einmalzahlung · Kein Abo · 30 Tage Geld-zurück-Garantie</small><a href="#programm">Was ist enthalten? ↓</a></div></div>
 <div class="media" id="film"><video playsinline preload="none" poster="poster.jpg?v=3" src="pilates.mp4?v=3" aria-label="Pilates zu Hause mit deutschen Untertiteln"></video><button class="play">▶　Video starten · 0:36</button></div></div>
@@ -77,7 +110,7 @@ footer .links button[aria-expanded=true]{background:#214c3c;color:white}
 <div class="items"><section><img src="kurs.jpg" alt="Pilates zu Hause mit dem Tablet"><div class="tag">Videokurs</div><h3>Pilates zum Mitmachen</h3><p>Starte eine aufgezeichnete Stunde, wenn du Zeit hast. Halte das Video an und wiederhole eine Bewegung, so oft du möchtest.</p></section>
 <section><img src="start.jpg" alt="Matte und Handtuch"><div class="tag">Bonus 01 · PDF</div><h3>In Ruhe aufwärmen</h3><p>Mit kurzen Aufwärmroutinen bereitest du dich auf die Stunde vor. Leg dir den Leitfaden direkt neben die Matte.</p></section>
 <section><img src="alltag.jpg" alt="Obst, Tee und ein Notizbuch"><div class="tag">Bonus 02 · PDF</div><h3>Ideen für deinen Alltag</h3><p>Entdecke Anregungen für deine Ernährung und kleine Gewohnheiten, die sich mit deinem Tagesablauf verbinden lassen.</p></section></div>
-<div class="reader"><div class="tag">Leseprobe · Beispielseiten</div><h2>Ein Blick ins Programm</h2><div class="pages"><button type="button" aria-pressed="true">Wochenplan</button><button type="button" aria-pressed="false">Aufwärmen</button><button type="button" aria-pressed="false">Alltagstipps</button></div><div class="leaf" aria-live="polite"></div></div><div class="offer bundle"><img src="img/Paket.webp" alt="Pilates zu Hause ab 50 – Dein Einstieg in mehr Bewegung"><div><div class="tag">Das Gesamtpaket</div><h2>Pilates zu Hause ab 50</h2><ul><li>Videokurs zum Mitmachen</li><li>Aufwärmroutinen als PDF</li><li>PDF mit Tipps für Ernährung und Alltag</li><li>Üben in deinem eigenen Tempo</li><li>30 Tage Geld-zurück-Garantie</li></ul><div><span class="amount">19 €</span> für alles · einmalig · kein Abo</div><button class="cta buy" type="button">Jetzt kaufen · 19 €　→</button><small>30 Tage Geld-zurück-Garantie · Checkout-Vorschau</small></div></div>
+<div class="reader"><div class="tag">Leseprobe · Beispielseiten</div><h2>Ein Blick ins Programm</h2><div class="pages"><button type="button" aria-pressed="true">Wochenplan</button><button type="button" aria-pressed="false">Aufwärmen</button><button type="button" aria-pressed="false">Alltagstipps</button></div><div class="leaf" aria-live="polite"></div></div><div class="compare"><div class="tag">Studio oder zu Hause?</div><h2>Was passt in deinen Alltag?</h2><table aria-label="Trainingsmöglichkeiten im Vergleich"><thead><tr><th>Typischer Studiokurs</th><th>Pilates zu Hause</th></tr></thead><tbody><tr><td><small>Zeit</small>Feste Kurszeiten</td><td><small>Zeit</small>Du wählst die Uhrzeit</td></tr><tr><td><small>Ort</small>Anfahrt zum Studio</td><td><small>Ort</small>Direkt bei dir zu Hause</td></tr><tr><td><small>Begleitung</small>Persönliches Feedback möglich</td><td><small>Begleitung</small>Video zum Pausieren und Wiederholen</td></tr><tr><td><small>Kosten</small>Je nach Studio pro Stunde oder im Abo</td><td><small>Kosten</small>Einmalig 19 € · kein Abo</td></tr></tbody></table></div><div class="offer bundle"><img src="img/Paket.webp" alt="Pilates zu Hause ab 50 – Dein Einstieg in mehr Bewegung"><div><div class="tag">Das Gesamtpaket</div><h2>Pilates zu Hause ab 50</h2><ul><li>Videokurs zum Mitmachen</li><li>Aufwärmroutinen als PDF</li><li>PDF mit Tipps für Ernährung und Alltag</li><li>Üben in deinem eigenen Tempo</li><li>30 Tage Geld-zurück-Garantie</li></ul><div><span class="amount">19 €</span> für alles · einmalig · kein Abo</div><button class="cta buy" type="button">Jetzt kaufen · 19 €　→</button><small>30 Tage Geld-zurück-Garantie · Checkout-Vorschau</small></div></div>
 <div class="promise"><strong>30<span>TAGE</span></strong><b>Geld-zurück-<wbr>Garantie</b></div><h2>Häufige Fragen</h2><details><summary>Kann ich ohne Vorkenntnisse starten?</summary><p>Ja. Schau dir die Bewegung zuerst in Ruhe an und mach dann in deinem Tempo mit.</p></details>
 <details><summary>Was brauche ich für die Übungen?</summary><p>Für die Übungen am Boden empfiehlt sich eine rutschfeste Matte. Für die Übungen im Sitzen kannst du einen stabilen Stuhl nutzen.</p></details>
 <details><summary>Wie viele Einheiten gibt es und wie lange dauern sie?</summary><p>Im Video siehst du sechs Übungen. Die genaue Anzahl und Dauer der Kurseinheiten stehen noch nicht fest.</p></details>
@@ -125,8 +158,8 @@ a[n]=old.includes(i)?old.filter(x=>x!==i):i>=exclusive?[i]:old.filter(x=>x<exclu
 paint()
 }
 function advance(){if(n<11){n++;render()}else analyze(0)}
-function analyze(k){frame(12+k,'<div class="tag">Deine Auswertung</div><h1 tabindex="-1">'+(k?'Deine Woche nimmt Form an.':'Wir ordnen deine Wünsche.')+'</h1><p>'+(k?pick(5)+' · '+pick(4):selectedText(1))+'</p><progress max="2" value="'+(k+1)+'"></progress>');timer=setTimeout(()=>k?result():analyze(1),1200)}
-function result(){let focus=a[2].map(i=>qs[2][2][i]).join(', ');frame(14,'<div class="tag">Dein persönlicher Vorschlag</div><h1 tabindex="-1">'+'Deine erste Pilates-Woche'+'</h1><p>'+selectedText(1,['Beweglichkeit','Kraft in der Körpermitte','Aktiver Alltag','Entspannung'])+'</p><div class="note"><b>'+get(5,['Mittwoch','Dienstag und Freitag','Montag, Mittwoch und Samstag'])+'</b><br>'+selectedText(6,['Morgens','Mittags','Abends','Je nach Tagesablauf'],', ')+' · '+pick(4)+'<br>'+selectedText(7,undefined,', ')+' · '+get(8,['Ruhiges Tempo','Fließende Übergänge','Zügiges Tempo'])+'</div><p>'+get(3,['Lerne zuerst eine Bewegung in Ruhe kennen.','Knüpfe an eine vertraute Übung an.','Verbinde vertraute Übungen zu einer Folge.'])+' '+(focus==='Noch offen'?'Probiere verschiedene Schwerpunkte aus.':'Dein Fokus für diese Woche – <b>'+focus+'</b>.')+'</p><p>'+selectedText(9,['Reserviere dir ein kurzes Zeitfenster im Kalender.','Lege vorab fest, mit welchem Video du beginnst.','Hake nach dem Üben jeden Termin ab.','Passe deine Termine jede Woche neu an.'],' ')+'</p><button class="cta" onclick="start()">▶　Einführung ansehen</button><p><small>Im Video erfährst du, wie du mit dem Programm zu Hause starten kannst.</small></p><nav><button class="plain" onclick="render()">← Zurück</button><button class="plain" onclick="n=0;a=[];render()">Neu starten</button></nav>');mountFilm()}
+function analyze(k){frame(12+k,'<div class="tag">Deine Auswertung</div><h1 tabindex="-1">'+(k?'Deine Woche nimmt Form an.':'Wir ordnen deine Wünsche.')+'</h1><p>'+(k?pick(5)+' · '+pick(4):selectedText(1))+'</p><div class="scan" role="progressbar" aria-label="Auswertung" aria-valuenow="'+(k?100:50)+'"><div class="'+(k?"full":"half")+'"></div></div>');timer=setTimeout(()=>k?result():analyze(1),1200)}
+function result(){let focus=a[2].map(i=>qs[2][2][i]).join(', ');frame(14,'<div class="tag">Dein Pilates-Profil</div><h1 tabindex="-1">'+'Deine erste Pilates-Woche'+'</h1><p>'+selectedText(1,['Beweglichkeit','Kraft in der Körpermitte','Aktiver Alltag','Entspannung'])+'</p><div class="stats"><div><span>Erfahrung</span><b>'+get(3,['Neu bei Pilates','Erste Erfahrung','Regelmäßiges Training'])+'</b></div><div><span>Dein Tempo</span><b>'+get(8,['Ruhig','Fließend','Zügig'])+'</b></div><div><span>So übst du am liebsten</span><b>'+selectedText(7,undefined,', ')+' · '+selectedText(6,['morgens','mittags','abends','flexibel'],', ')+'</b></div></div><div class="weekbox"><b>Deine Trainingstage</b><small>Tippe auf einen Tag, um ihn hinzuzufügen oder abzuwählen.</small><div class="week" role="group" aria-label="Trainingstage"></div><output aria-live="polite"></output></div><p>'+get(3,['Lerne zuerst eine Bewegung in Ruhe kennen.','Knüpfe an eine vertraute Übung an.','Verbinde vertraute Übungen zu einer Folge.'])+' '+(focus==='Noch offen'?'Probiere verschiedene Schwerpunkte aus.':'Dein Fokus für diese Woche – <b>'+focus+'</b>.')+'</p><p>'+selectedText(9,['Reserviere dir ein kurzes Zeitfenster im Kalender.','Lege vorab fest, mit welchem Video du beginnst.','Hake nach dem Üben jeden Termin ab.','Passe deine Termine jede Woche neu an.'],' ')+'</p><button class="cta" onclick="start()">▶　Einführung ansehen</button><p><small>Im Video erfährst du, wie du mit dem Programm zu Hause starten kannst.</small></p><nav><button class="plain" onclick="render()">← Zurück</button><button class="plain" onclick="n=0;a=[];render()">Neu starten</button></nav>','profile');mountFilm()}
 function mountFilm(){
  main.append(document.querySelector('#landing').content.cloneNode(true))
 {
@@ -152,7 +185,30 @@ cards[2].querySelector('b').textContent='In Ruhe abschalten'
 cards[3].querySelector('b').textContent='Mehr Bewegung in den Alltag bringen'
 goals.forEach(g=>cards[order[g]].classList.add('chosen'))
 one('.perks').append(...cards.filter(c=>c.classList.contains('chosen')),...cards.filter(c=>!c.classList.contains('chosen')))
-pages[0][3][0]='Dein Vorschlag für diese Woche: '+get(5,['Mittwoch','Dienstag und Freitag','Montag, Mittwoch und Samstag'])+' · '+pick(4)+' pro Termin.'
+
+const days=['Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag','Sonntag']
+const chosen=new Set([[2],[1,4],[0,2,5]][a[5]])
+const week=main.querySelector('.week')
+function refreshWeek(){
+const selected=days.filter((_,i)=>chosen.has(i))
+week.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(chosen.has(i))))
+const plan=selected.join(', ')+' · '+pick(4)+' pro Termin'
+main.querySelector('.weekbox output').textContent=plan
+pages[0][3][0]='Deine Woche: '+plan+'.'
+if(one('.pages button').getAttribute('aria-pressed')==='true')openPage(0)
+}
+days.forEach((day,i)=>{
+const b=document.createElement('button')
+b.type='button';b.setAttribute('aria-label',day);b.textContent=day.slice(0,2)
+b.onclick=()=>{
+if(chosen.has(i)&&chosen.size===1){main.querySelector('.weekbox output').textContent='Wähle zuerst einen anderen Tag aus, um deinen Termin zu verschieben.';return}
+if(chosen.has(i))chosen.delete(i);else chosen.add(i)
+refreshWeek()
+}
+week.append(b)
+})
+refreshWeek()
+
 openPage([1,2,0][a[11][0]])
 
 }
@@ -161,12 +217,12 @@ openPage([1,2,0][a[11][0]])
  main.querySelectorAll('.buy').forEach(b=>b.onclick=()=>{v.pause();main.querySelector('dialog').showModal()})
  btn.onclick=start
  v.onplay=()=>btn.hidden=true
- v.onended=()=>{btn.textContent='▶ Noch einmal ansehen';btn.hidden=false;main.querySelector('.action').scrollIntoView({behavior:'smooth',block:'center'})}
- main.querySelectorAll('#vsl a').forEach(link=>link.onclick=e=>{e.preventDefault();main.querySelector(link.hash).scrollIntoView({behavior:'smooth'})})
+ v.onended=()=>{btn.textContent='▶ Noch einmal ansehen';btn.hidden=false;main.querySelector('.action').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'center'})}
+ main.querySelectorAll('#vsl a').forEach(link=>link.onclick=e=>{e.preventDefault();main.querySelector(link.hash).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})})
 }
 function start(){
  const v=main.querySelector('video')
- v.scrollIntoView({behavior:'smooth',block:'center'})
+ v.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'center'})
  v.controls=true
  v.play().catch(()=>main.querySelector('.play').hidden=false)
 }
