@@ -120,7 +120,33 @@ footer .links button[aria-expanded=true]{background:#214c3c;color:white}
 #vsl .experiencias small{display:block;max-width:700px;margin:auto;color:#495e55;line-height:1.5}
 @media(max-width:940px){#vsl .mensajes{grid-template-columns:1fr;max-width:540px}#vsl .experiencias{margin:40px auto}}
 </style>
-<header><strong>pilates <i>en casa</i></strong><small>Para mujeres de 50 años en adelante</small></header><main></main><template id="landing"><div id="vsl"><div class="hero"><div class="intro"><div class="tag">Pilates para mujeres de 50 años en adelante</div><h2>Muévete con más libertad <i>con Pilates en casa.</i></h2><p>Conoce seis ejercicios para practicar sentada, de pie o en el tapete.</p><div class="action"><button class="cta buy" type="button">Comprar ahora · $349 MXN →</button><small>Pago único · Sin mensualidades · 30 días de garantía</small><a href="#programm">¿Qué incluye? ↓</a></div></div>
+<style>
+.quiz16{max-width:620px;margin:0 auto 30px;text-align:center;animation:enter16 .24s ease-out}
+@keyframes enter16{from{opacity:.3;transform:translateY(6px)}}
+@media(prefers-reduced-motion:reduce){.quiz16{animation:none}}
+.quiz16 nav{display:flex;align-items:center;justify-content:space-between;margin:0;font-size:15px}
+.quiz16 progress{display:block;width:100%;height:9px;accent-color:#207554;margin:10px auto 26px;border:none;border-radius:20px;overflow:hidden}
+.quiz16 progress::-webkit-progress-bar{background:#dce6df}
+.quiz16 progress::-webkit-progress-value{background:#207554;border-radius:20px}
+.quiz16 h1{font-size:clamp(25px,5vw,36px);line-height:1.14;margin:18px auto;outline:none;text-wrap:balance}
+.quiz16 h2{font-size:22px;margin:12px auto}
+.quiz16 p{font-size:17px;margin:12px auto 18px}
+.quiz16 .answers{display:grid;gap:9px}
+.quiz16 .answers button{display:flex;align-items:center;text-align:left;min-height:54px;width:100%;margin:0;padding:12px 16px;gap:12px}
+.quiz16 .answers span{margin-left:auto;font-size:23px;line-height:1}
+.quiz16 .answers span:empty{border:1px solid #90aa9b;border-radius:6px;min-width:20px;height:20px}
+.quiz16 .answers [aria-pressed=true]{background:#e0f1e6;color:#154c37;border-color:#207554}
+.quiz16 .answers img{width:68px;height:68px;object-fit:contain;border-radius:10px}
+.quiz16[data-step="2"] .answers button{padding:5px 12px}
+.quiz16 .cta{width:100%;justify-content:center}
+.quiz16 .cta:disabled{opacity:.45;cursor:default}
+.quiz16 .mxpic{max-width:390px;margin:auto}
+.quiz16 .mensajes{display:flex;overflow:auto;scroll-snap-type:x mandatory;gap:12px}
+.quiz16 .mensaje{flex:0 0 min(85%,310px);scroll-snap-align:start}
+.quiz16 .mensaje img{width:100%;border-radius:14px}
+.quiz16 .aims{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.quiz16 .aims b{padding:12px;background:#e6eee4;border-radius:14px;font-size:16px}
+</style><header><strong>pilates <i>en casa</i></strong><small>Para mujeres de 50 años en adelante</small></header><main></main><template id="landing"><div id="vsl"><div class="hero"><div class="intro"><div class="tag">Pilates para mujeres de 50 años en adelante</div><h2>Muévete con más libertad <i>con Pilates en casa.</i></h2><p>Conoce seis ejercicios para practicar sentada, de pie o en el tapete.</p><div class="action"><button class="cta buy" type="button">Comprar ahora · $349 MXN →</button><small>Pago único · Sin mensualidades · 30 días de garantía</small><a href="#programm">¿Qué incluye? ↓</a></div></div>
 <div class="media" id="film"><video playsinline preload="none" poster="poster.jpg?v=4" src="pilates.mp4?v=4" aria-label="Pilates en casa con subtítulos en español"></video><button class="play">▶ Ver video · 0:36</button></div></div>
 <h2>¿Cómo te puede ayudar el Pilates?</h2><div class="perks"><div><div class="mxpic quad" style="--xx:-1%;--yy:-103%"><img alt="" src="img/mx-A5.webp"></div><b>Mejorar tu movilidad</b></div><div><div class="mxpic quad" style="--xx:-103%;--yy:-103%"><img alt="" src="img/mx-A5.webp"></div><b>Fortalecer el abdomen</b></div><div><div class="mxpic quad" style="--xx:-1%;--yy:-1%"><img alt="" src="img/mx-A6.webp"></div><b>Practicar a tu ritmo</b></div><div><div class="mxpic quad" style="--xx:-103%;--yy:-1%"><img alt="" src="img/mx-A6.webp"></div><b>Sentirte mejor en tu día a día</b></div></div><div id="programm" class="tag">Todo lo que incluye</div><h2>Tu curso en video y dos guías</h2>
 <div class="items"><section><div class="mxpic quad" style="--xx:-1%;--yy:-103%"><img alt="" src="img/mx-A6.webp"></div><div class="tag">Curso en video</div><h3>Sigue cada ejercicio paso a paso</h3><p>Elige el momento que más te convenga. Puedes pausar la clase y repetir cada movimiento las veces que quieras.</p></section>
@@ -139,32 +165,80 @@ footer .links button[aria-expanded=true]{background:#214c3c;color:white}
 </div></template>
 <script>
 const parts=["img/02-dor-pescoco.webp","img/02-dor-lombar.webp","img/02-dor-quadris.webp","img/02-dor-joelho.webp","img/02-dor-corpo.webp","img/02-dor-nenhuma.webp"]
-const qs=[["¿Cuántos años tienes?","Descubre cómo integrar Pilates a tu rutina. Al final recibirás una propuesta para tu primera semana.",["Menos de 50","50 a 59 años","60 a 69 años","70 años o más"],0],["¿Qué te gustaría lograr con Pilates?","Elige lo que más te importa.",["Moverme con más facilidad","Fortalecer el abdomen","Moverme más para apoyar mi meta de bajar de peso","Relajarme al final del día"],1],["¿Qué parte del cuerpo te gustaría trabajar?","Elige las zonas en las que te quieres enfocar.",["Cuello y hombros","Espalda","Cadera","Rodillas y piernas","Todo el cuerpo","Aún no lo sé"],2],["¿Has hecho Pilates antes?","Cuéntanos un poco sobre tu experiencia.",["Es mi primera vez","Ya lo he probado","Practico con frecuencia"],3],["¿Cuánto tiempo puedes dedicarle al día?","Piensa en un día en el que tengas mucho que hacer.",["5 a 10 minutos","10 a 20 minutos","20 a 30 minutos"],0],["¿Cuántos días a la semana te gustaría practicar?","Elige lo que te resulte más fácil para empezar.",["Un día a la semana","Dos días a la semana","Tres días a la semana"],1],["¿En qué momento del día tienes tiempo para ti?","Elige los horarios que mejor se adapten a tu rutina.",["En la mañana","Al mediodía","En la tarde o noche","Depende del día"],2],["¿Cómo te gustaría practicar en casa?","Elige las posiciones que prefieras.",["En el tapete","Sentada en una silla firme","De pie","Combinando varias posiciones"],3],["¿A qué ritmo te gusta hacer ejercicio?","Imagina que estás siguiendo una clase en video.",["Con calma y varias pausas","A un ritmo constante y fluido","Un poco más rápido"],0],["¿Qué te cuesta más al mantener una rutina?","Piensa en lo que suele pasar durante la semana.",["Me falta tiempo","No sé por dónde empezar","Me cuesta mantener la motivación","Se me facilita seguir mi rutina"],1],["¿Dónde vas a ver las clases?","Así podrás preparar tu espacio antes de empezar.",["En la televisión","En una tableta o computadora","En el celular"],2],["¿Qué te ayudaría a empezar?","Elige lo que te gustaría probar durante tu primera semana.",["Una rutina corta de calentamiento","Consejos para crear hábitos saludables","Un plan semanal con días definidos"],3]]
-const main=document.querySelector('main')
-let n=0,a=[],timer,slide=0,playing=false
-const pick=i=>qs[i][2][a[i]],get=(i,items)=>items[a[i]]
-
 function photo(i){
  const q=i-1, file=i===21?'B1':i?'A'+(2+Math.floor(q/4)):'A1'
  return '<div class="mxpic '+(i&&i<21?'quad':'')+'" style="--xx:'+(q%2?-103:-1)+'%;--yy:'+(q%4>=2?-103:-1)+'%"><img alt="" src="img/mx-'+file+'.webp"></div>'
 }
-function scene(i){return photo([0,2,1,3,4,5,6,7,8,9,10,11,12,13,14][i])}
-function frame(photo,body,cls=''){main.innerHTML='<article class="'+cls+'"><figure>'+scene(photo)+'<figcaption>Pilates · A tu ritmo</figcaption></figure><section>'+body+'</section></article>';scrollTo(0,0);main.querySelector('h1').focus({preventScroll:true})}
-const multi=()=>[1,2,6,7,9,11].includes(n)
-function selectedText(index,options=qs[index][2],separator=' · '){return a[index].map(i=>options[i]).join(separator)}
-function render(){main.querySelector("video")?.pause();clearTimeout(timer);let [title,sub,opts,pic]=qs[n];frame([0,2,1,3,4,5,6,7,8,9,10,11][n],'<nav>'+(n?'<button class="plain" onclick="n--;render()">← Atrás</button>':'<span>Tu quiz de Pilates</span>')+'<span>Pregunta '+(n+1)+' de 12</span></nav><div class="bar"><div style="width:'+((n+1)*100/12)+'%"></div></div><h1 tabindex="-1">'+title+'</h1><p>'+sub+(multi()?'<small class="hint">Puedes elegir varias opciones</small>':'')+'</p><div class="grid '+(multi()?'multi ':'')+([0,2].includes(n)?'two':'')+'">'+opts.map((s,i)=>'<button class="'+(n===2?'tile':'')+'" aria-pressed="false" onclick="selectOpt('+i+')">'+(n===2?'<img alt="" src="'+parts[i]+'">':'')+s+'<span class="mark"></span></button>').join('')+'</div><button class="cta" id="next" onclick="advance()">'+(n===11?'Ver mi plan':'Continuar')+'　→</button>',n===2?'compact':'');paint()}
-function paint(){document.querySelectorAll('.grid button').forEach((b,i)=>{let on=multi()?a[n]?.includes(i):a[n]===i;b.setAttribute('aria-pressed',!!on);b.lastChild.textContent=on?'✓':''});document.querySelector('#next').disabled=multi()?!a[n]?.length:a[n]==null}
-function selectOpt(i){
-if(!multi())a[n]=i
-else{
-const exclusive={2:4,6:3,7:3,9:3}[n]??Infinity,old=a[n]||[]
-a[n]=old.includes(i)?old.filter(x=>x!==i):i>=exclusive?[i]:old.filter(x=>x<exclusive).concat(i)
+const main=document.querySelector('main')
+let n=1,a={},timer
+const questions={
+1:['¿Cuántos años tienes?',['Menos de 50 años','De 50 a 60 años','De 61 a 70 años','Más de 70 años']],
+2:['¿Dónde sientes molestias con más frecuencia?',['Cadera y pelvis','Espalda baja','Cuello y hombros','Rodillas','En todo el cuerpo','No tengo molestias'],5],
+3:['¿El dolor te limita en tu día a día?',['Sí','No']],
+4:['¿Qué movimientos o posturas te resultan incómodos?',['Arrodillarme','Acostarme en el piso','Levantar los brazos','Doblar las rodillas','Girar el torso','Inclinarme hacia adelante','Apoyarme en las manos','Estar de pie mucho tiempo','Ninguno de estos'],8],
+5:['¿Ya consultaste a un médico o te hiciste una revisión?',['Sí','No']],
+6:['¿Qué actividades físicas haces o has hecho?',['Ir al gimnasio','Pilates','Salir a caminar','Nunca he hecho ejercicio','Otra actividad'],3],
+7:['¿Qué te gustaría mejorar?',['Aliviar las molestias','Recuperar movilidad','Recuperar fuerza muscular','Moverme más','Dormir mejor','Bajar de peso'],null],
+10:['¿Qué te ha frenado hasta ahora?',['No sé qué ejercicios hacer','No sé por dónde empezar','Me da miedo lastimarme','Me falta motivación','Tengo poco tiempo','Me cuesta ser constante'],null],
+11:['¿Cómo es tu rutina diaria?',['Tengo muchas ocupaciones y poco tiempo para mí','Mi horario es flexible y puedo organizar mi tiempo']],
+12:['¿Qué es importante para ti para entrenar en casa con comodidad y confianza?',['Practicar donde yo quiera','Ver los videos cuando me convenga','No tener que comprar aparatos costosos','Recibir el enlace por correo y entrar con un clic'],null]
 }
-paint()
+const loads={8:['Estamos analizando tus respuestas',5],13:['Buscamos una opción para ti',5],15:['Estamos preparando tu plan',7]}
+const goalsText=()=>a[7].map(i=>questions[7][1][i]).join(' · ')
+function back(){do{n--}while(loads[n]);render()}
+function next(){n++;render()}
+function render(){
+ clearInterval(timer)
+ main.querySelector('video')?.pause()
+ const q=questions[n],load=loads[n]
+ let body=''
+ if(q){
+ const [title,options,exclusive]=q,multi=q.length===3
+ body=(n===1?'<div class="tag">Pilates en casa · 50+</div><h2>Muévete a tu ritmo, sin aparatos</h2>':'')+'<h1>'+title+'</h1>'+
+ (n===3?'<p>Por ejemplo, al levantarte, subir escaleras o amarrarte las agujetas.</p>':'')+
+ (multi?'<p>Puedes elegir varias opciones.</p>':'')+
+ '<div class="answers">'+options.map((v,i)=>'<button data-option="'+i+'">'+(n===2?'<img alt="" src="'+parts[[2,1,0,3,4,5][i]]+'">':'')+v+'<span></span></button>').join('')+'</div>'+
+ (n===1?'<p>Al final recibirás una propuesta personalizada para tu primera semana.</p>':'')
+ }else if(load){
+ body=(n===13?photo(11)+'<p>'+goalsText()+'</p>':n===15?photo(13)+'<p>Pilates en casa · A tu ritmo</p>':'')+'<h1>'+load[0]+'</h1><progress max="100" value="0"></progress><b class="percent">0%</b>'
+ }else if(n===9){
+ body='<h1>¡Vas por muy buen camino!</h1>'+document.querySelector('#landing').content.querySelector('.experiencias').outerHTML
+ }else if(n===14){
+ body='<div class="tag">Encontramos una opción para ti</div><h1>Pilates en casa a tu ritmo</h1>'+photo(12)+'<h2>¿Qué puedes trabajar?</h2><div class="aims"><b>Comodidad al moverte</b><b>Fuerza muscular</b><b>Flexibilidad</b><b>Relajación antes de dormir</b></div><p>✓ Movimientos suaves<br>✓ Sin aparatos especiales<br>✓ En el horario que tú elijas</p>'
+ }else{
+ body='<div class="tag">Tu perfil de Pilates</div><h1>Tu primera semana de Pilates</h1><p>'+goalsText()+'</p>'+photo(14)+'<div class="weekbox"><b>Tus días de práctica sugeridos</b><small>Toca un día para agregarlo o quitarlo de tu plan.</small><div class="week" role="group" aria-label="Días de práctica"></div><output aria-live="polite"></output></div><button class="cta" onclick="start()">▶ Ver cómo empezar</button><button class="plain" onclick="n=1;a={};render()">Empezar de nuevo</button>'
+ }
+ main.innerHTML='<div class="quiz16" data-step="'+n+'"><nav>'+(n>1?'<button class="plain" onclick="back()">← Atrás</button>':'<span></span>')+'<b>'+n+' / 16</b></nav><progress value="'+n+'" max="16" aria-label="Avance"></progress>'+body+(!load&&n!==16&&(!q||q.length===3)?'<button class="cta forward" onclick="next()">'+(n===14?'Sí, eso quiero':'Continuar')+'</button>':'')+'</div>'
+ scrollTo(0,0)
+ const heading=main.querySelector('h1')
+ heading.tabIndex=-1;heading.focus({preventScroll:true})
+ if(q){
+ const buttons=main.querySelectorAll('[data-option]'),forward=main.querySelector('.forward')
+ function paint(){
+ buttons.forEach((b,i)=>{
+ const on=!!a[n]?.includes(i)
+ b.setAttribute('aria-pressed',on)
+ b.lastChild.textContent=on?'✓':forward?'':'›'
+ })
+ if(forward)forward.disabled=!a[n]?.length
+ }
+ buttons.forEach((b,i)=>b.onclick=()=>{
+ if(!forward){a[n]=[i];next();return}
+ const old=a[n]||[]
+ a[n]=old.includes(i)?old.filter(x=>x!==i):i===q[2]?[i]:old.filter(x=>x!==q[2]).concat(i)
+ paint()
+ })
+ paint()
+ }else if(load){
+ const begin=performance.now()
+ timer=setInterval(()=>{
+ const value=Math.min(100,Math.floor((performance.now()-begin)/(load[1]*10)))
+ main.querySelector('progress:last-of-type').value=value
+ main.querySelector('.percent').textContent=value+'%'
+ if(value===100)next()
+ },80)
+ }else if(n===16)mountFilm()
 }
-function advance(){if(n<11){n++;render()}else analyze(0)}
-function analyze(k){frame(12+k,'<div class="tag">Tu plan de Pilates</div><h1 tabindex="-1">'+(k?'Tu primera semana está casi lista':'Estas son tus metas')+'</h1><p>'+(k?pick(5)+' · '+pick(4):selectedText(1))+'</p><div class="scan" role="progressbar" aria-label="Preparando tu plan" aria-valuenow="'+(k?100:50)+'"><div class="'+(k?"full":"half")+'"></div></div>');timer=setTimeout(()=>k?result():analyze(1),1200)}
-function result(){let focus=a[2].map(i=>qs[2][2][i]).join(', ');frame(14,'<div class="tag">Tu perfil de Pilates</div><h1 tabindex="-1">'+'Tu primera semana de Pilates'+'</h1><p>'+selectedText(1,['Movilidad','Fuerza abdominal','Más actividad diaria','Relajación'])+'</p><div class="stats"><div><span>Experiencia</span><b>'+get(3,['Principiante','Algo de experiencia','Práctica frecuente'])+'</b></div><div><span>Tu ritmo</span><b>'+get(8,['Tranquilo','Fluido','Ágil'])+'</b></div><div><span>Tus preferencias</span><b>'+selectedText(7,undefined,', ')+' · '+selectedText(6,['en la mañana','al mediodía','en la tarde o noche','con horario flexible'],', ')+'</b></div></div><div class="weekbox"><b>Tus días de práctica</b><small>Toca un día para agregarlo o quitarlo de tu plan.</small><div class="week" role="group" aria-label="Días de práctica"></div><output aria-live="polite"></output></div><p>'+get(3,['Empieza con un movimiento y tómate tu tiempo.','Empieza con un ejercicio que ya conozcas.','Combina ejercicios que ya conozcas en una secuencia.'])+' '+(focus==='Aún no lo sé'?'Prueba ejercicios para distintas zonas del cuerpo.':'Esta semana te enfocarás en <b>'+focus+'</b>.')+'</p><p>'+selectedText(9,['Aparta unos minutos en tu calendario.','Elige con anticipación el video con el que vas a empezar.','Marca en tu calendario cada práctica que completes.','Ajusta tus horarios cada semana.'],' ')+'</p><button class="cta" onclick="start()">▶　Ver cómo empezar</button><p><small>Descubre en 36 segundos cómo practicar Pilates en casa.</small></p><nav><button class="plain" onclick="render()">← Atrás</button><button class="plain" onclick="n=0;a=[];render()">Empezar de nuevo</button></nav>','profile');mountFilm()}
 function mountFilm(){
  main.append(document.querySelector('#landing').content.cloneNode(true))
 {
@@ -183,21 +257,21 @@ one('.info').textContent=show?notes[i][1]:''
 if(show)one('.info').scrollIntoView({block:'center'})
 })
 
-const goals=a[1],cards=all('.perks > div'),order=[0,1,3,2]
-one('.intro h2').textContent=goals.length>1?'Pilates en casa a tu ritmo':['Muévete con más facilidad en tu día a día','Fortalece tu abdomen con Pilates','Dale más movimiento a tu día','Un momento para relajarte con Pilates'][goals[0]]
-one('.intro p').textContent='Tu enfoque: '+selectedText(1,['movilidad','fuerza abdominal','actividad física','relajación'],', ')+'. Tienes '+pick(4)+' para practicar. Mira estos seis ejercicios y elige uno para empezar.'
+const goals=a[7].map(i=>[0,0,1,2,3,2][i]),cards=all('.perks > div'),order=[0,1,3,2]
+one('.intro h2').textContent='Pilates en casa a tu ritmo'
+one('.intro p').textContent='Tus metas: '+goalsText()+'. Mira estos seis ejercicios y elige uno para empezar.'
 cards[2].querySelector('b').textContent='Tomarte un momento para ti'
 cards[3].querySelector('b').textContent='Moverte más durante el día'
 goals.forEach(g=>cards[order[g]].classList.add('chosen'))
 one('.perks').append(...cards.filter(c=>c.classList.contains('chosen')),...cards.filter(c=>!c.classList.contains('chosen')))
 
 const days=['Lunes','Martes','Miércoles','Jueves','Viernes','Sábado','Domingo']
-const chosen=new Set([[2],[1,4],[0,2,5]][a[5]])
+const chosen=new Set(a[11][0]?[0,2,5]:[1,4])
 const week=main.querySelector('.week')
 function refreshWeek(){
 const selected=days.filter((_,i)=>chosen.has(i))
 week.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(chosen.has(i))))
-const plan=selected.join(', ')+' · '+pick(4)+' por sesión'
+const plan=selected.join(', ')
 main.querySelector('.weekbox output').textContent=plan
 pages[0][3][0]='Tu semana: '+plan+'.'
 if(one('.pages button').getAttribute('aria-pressed')==='true')openPage(0)
@@ -214,7 +288,7 @@ week.append(b)
 })
 refreshWeek()
 
-openPage([1,2,0][a[11][0]])
+openPage(0)
 
 }
 
