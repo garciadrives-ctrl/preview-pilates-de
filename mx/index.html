@@ -159,13 +159,19 @@ main #vsl{border:0;margin:0;padding:0}
 #vsl .included ul{list-style:none;margin:22px 0;padding:0}
 #vsl .included li{position:relative;padding-left:30px;margin:16px 0}
 #vsl .included li:before{content:'✓';color:#b14721;font-weight:bold;position:absolute;left:0}
-#vsl .orderbox{display:block;background:#e6eee4;border-radius:22px;text-align:center;padding:clamp(20px,4vw,36px);margin:28px 0}
-#vsl .orderbox p{margin:14px 0;font-size:17px}
-#vsl .orderbox strong{font-size:25px}
-#vsl .orderbox .buy{display:block;width:100%;max-width:440px;margin:14px auto;text-align:center;color:white;background:#155742;font-size:20px;min-height:56px}
-#vsl .orderbox small{display:block;font-size:14px}
-#vsl .media{width:100%;margin:auto}
-#vsl .media video{height:auto;object-fit:contain}
+#vsl .orderbox{display:block;text-align:center;margin:clamp(32px,5vw,50px) auto}
+#vsl .orderbox h2{font:700 clamp(19px,3vw,23px)/1.3 "Segoe UI",sans-serif;text-align:left;margin:0 0 20px}
+#vsl .orderbox h2 span{color:#ae411f}
+#vsl .pricecard{overflow:hidden;background:white;border:1px solid #d4ded7;border-radius:22px;padding-bottom:20px;font-size:clamp(15px,2.5vw,18px);box-shadow:0 8px 28px #15382b08}
+#vsl .pricecard b{display:block;padding:13px;background:#164638;color:white;font-size:18px}
+#vsl .pricecard strong{display:block;margin:22px 8px 0;font:700 clamp(17px,3vw,22px)/1.3 "Segoe UI",sans-serif}
+#vsl .amount{color:#ae411f;font:800 clamp(58px,11vw,86px)/1.2 "Segoe UI",sans-serif;letter-spacing:-.045em;margin:6px 0}
+#vsl .amount span{font-size:.46em;letter-spacing:0}
+#vsl .orderbox .buy{display:block;width:100%;max-width:none;margin:20px 0;text-align:center;color:white;background:#b34722;border-radius:16px;border:0;box-shadow:0 4px #803016;font:750 clamp(19px,3vw,24px)/1.25 "Segoe UI",sans-serif;padding:21px 8px;cursor:pointer}
+#vsl .orderbox .buy:hover{background:#963917}
+#vsl .orderbox .buy:active{transform:translateY(3px);box-shadow:0 1px #803016}
+#vsl .orderbox small{display:flex;align-items:center;justify-content:center;gap:8px;font-size:clamp(14px,2vw,16px)}
+#vsl .practice{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:top;display:block;border-radius:22px}
 #vsl .included .reader{margin:14px 0;padding:12px}
 #vsl .included .weekbox{margin-top:18px}
 #vsl .included .pages{flex-wrap:wrap}
@@ -180,14 +186,29 @@ main #vsl{border:0;margin:0;padding:0}
 <li><b>Guía de calentamiento en PDF</b> para prepararte antes de cada sesión.</li>
 <li><b>Guía de alimentación y hábitos en PDF</b> con ideas sencillas para tu día a día.</li>
 </ul><details><summary>Explora el plan y las guías</summary><div class="weekbox"><b>Tus días de práctica sugeridos</b><small>Toca un día para agregarlo o quitarlo de tu plan.</small><div class="week" role="group" aria-label="Días de práctica"></div><output aria-live="polite"></output></div><div class="reader"><div class="tag">Páginas de muestra</div><h2>Conoce el programa por dentro</h2><div class="pages"><button type="button" aria-pressed="true">Plan semanal</button><button type="button" aria-pressed="false">Calentamiento</button><button type="button" aria-pressed="false">Hábitos diarios</button></div><div class="leaf" aria-live="polite"></div></div></details></div>
-<div class="action orderbox"><h2>Empieza tu programa de Pilates</h2><p><strong>$349 MXN</strong> · Pago único</p><button class="cta buy" type="button">Comprar ahora →</button><small>Sin mensualidades · Garantía de devolución de 30 días</small></div><div class="media" id="film"><video playsinline preload="none" poster="poster.jpg?v=4" src="pilates.mp4?v=4" aria-label="Pilates en casa con subtítulos en español"></video><button class="play">▶ Ver video · 0:36</button></div><div class="action orderbox"><h2>Practica en casa a tu ritmo</h2><p><strong>$349 MXN</strong> · Pago único</p><button class="cta buy" type="button">Comprar ahora →</button><small>Sin mensualidades · Garantía de devolución de 30 días</small></div><div class="experiencias" aria-labelledby="opiniones" role="region"><div class="tag">Pilates en casa · México</div><h2 id="opiniones">Así les fue con el programa</h2><p>Toca una imagen para ampliarla.</p><div class="mensajes"><a class="mensaje" href="img/opinion-1.webp" target="_blank" rel="noopener" title="Ampliar mensaje"><img src="img/opinion-1.webp" alt="¡Hola! Quería contarles cómo me fue 😊 Ya terminé los 28 días y la verdad no pensé que 15 minutos hicieran tanta diferencia. En las mañanas siento la espalda baja mucho menos tensa y por fin puedo volver a amarrarme las agujetas sin sentir ese jalón tan molesto 🙌 ¡Gracias por hacer que sea tan fácil incluirlo en mi rutina!" width="1796" height="876"></a><a class="mensaje" href="img/opinion-2.webp" target="_blank" rel="noopener" title="Ampliar mensaje"><img src="img/opinion-2.webp" alt="Después de cuatro semanas les cuento que ¡sí lo logré! 😅 Normalmente a los cinco días lo dejo porque me faltan tiempo y disciplina. Pero hacer un ratito de ejercicio en la sala cuatro veces por semana, sin aparatos, se me hizo muy llevadero. Ya no siento el cuello tan tenso y hasta parece que me cuesta menos trabajo quedarme dormida en la noche." width="1804" height="872"></a><a class="mensaje" href="img/opinion-3.webp?v=5" target="_blank" rel="noopener" title="Ampliar mensaje"><img src="img/opinion-3.webp?v=5" alt="Les soy sincera, al principio me dio desconfianza que fuera un solo pago. Solo me animé a comprarlo por la garantía de 30 días, jaja. Pero la verdad me da mucho gusto haberlo hecho. Por fin sé qué ejercicios me hacen bien sin lastimarme. Enseguida le mandé el enlace a mi hermana, que tiene los mismos problemas de espalda y rodillas que yo 🙏" width="1792" height="864"></a></div><small>Cada experiencia es personal y los resultados pueden variar.</small></div><div class="action orderbox"><h2>Quiero empezar con Pilates en casa</h2><p><strong>$349 MXN</strong> · Pago único</p><button class="cta buy" type="button">Comprar ahora →</button><small>Sin mensualidades · Garantía de devolución de 30 días</small></div><details class="help"><summary>Preguntas frecuentes</summary><details><summary>¿Puedo empezar si nunca he hecho Pilates?</summary><p>Sí. Primero observa el movimiento y luego inténtalo a tu ritmo.</p></details>
+<div class="action orderbox">
+<h2>¡Ahora te toca a ti! <span aria-hidden="true">↓</span></h2>
+<div class="pricecard"><b>Precio de lanzamiento</b><strong>Programa completo de 28 días</strong>
+<div class="amount">$349 <span>MXN</span></div>Un solo pago · Sin mensualidades</div>
+<button class="cta buy" type="button">Empezar por $349 MXN</button>
+<small><svg aria-hidden="true" width="22" height="24" viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2 22 6v6q0 7-10 12Q2 19 2 12V6Z"/><path d="m7 12 4 4 6-7"/></svg>Garantía de devolución de 30 días</small></div><img class="practice" src="poster.jpg?v=4" alt="Instructora de Pilates haciendo un estiramiento lateral en casa"><div class="action orderbox">
+<h2>Empieza desde casa <span aria-hidden="true">↓</span></h2>
+<div class="pricecard"><b>Precio de lanzamiento</b><strong>Programa completo de 28 días</strong>
+<div class="amount">$349 <span>MXN</span></div>Un solo pago · Sin mensualidades</div>
+<button class="cta buy" type="button">Empezar por $349 MXN</button>
+<small><svg aria-hidden="true" width="22" height="24" viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2 22 6v6q0 7-10 12Q2 19 2 12V6Z"/><path d="m7 12 4 4 6-7"/></svg>Garantía de devolución de 30 días</small></div><div class="experiencias" aria-labelledby="opiniones" role="region"><div class="tag">Pilates en casa · México</div><h2 id="opiniones">Así les fue con el programa</h2><p>Toca una imagen para ampliarla.</p><div class="mensajes"><a class="mensaje" href="img/opinion-1.webp" target="_blank" rel="noopener" title="Ampliar mensaje"><img src="img/opinion-1.webp" alt="¡Hola! Quería contarles cómo me fue 😊 Ya terminé los 28 días y la verdad no pensé que 15 minutos hicieran tanta diferencia. En las mañanas siento la espalda baja mucho menos tensa y por fin puedo volver a amarrarme las agujetas sin sentir ese jalón tan molesto 🙌 ¡Gracias por hacer que sea tan fácil incluirlo en mi rutina!" width="1796" height="876"></a><a class="mensaje" href="img/opinion-2.webp" target="_blank" rel="noopener" title="Ampliar mensaje"><img src="img/opinion-2.webp" alt="Después de cuatro semanas les cuento que ¡sí lo logré! 😅 Normalmente a los cinco días lo dejo porque me faltan tiempo y disciplina. Pero hacer un ratito de ejercicio en la sala cuatro veces por semana, sin aparatos, se me hizo muy llevadero. Ya no siento el cuello tan tenso y hasta parece que me cuesta menos trabajo quedarme dormida en la noche." width="1804" height="872"></a><a class="mensaje" href="img/opinion-3.webp?v=5" target="_blank" rel="noopener" title="Ampliar mensaje"><img src="img/opinion-3.webp?v=5" alt="Les soy sincera, al principio me dio desconfianza que fuera un solo pago. Solo me animé a comprarlo por la garantía de 30 días, jaja. Pero la verdad me da mucho gusto haberlo hecho. Por fin sé qué ejercicios me hacen bien sin lastimarme. Enseguida le mandé el enlace a mi hermana, que tiene los mismos problemas de espalda y rodillas que yo 🙏" width="1792" height="864"></a></div><small>Cada experiencia es personal y los resultados pueden variar.</small></div><div class="action orderbox">
+<h2>Da el primer paso hoy <span aria-hidden="true">↓</span></h2>
+<div class="pricecard"><b>Precio de lanzamiento</b><strong>Programa completo de 28 días</strong>
+<div class="amount">$349 <span>MXN</span></div>Un solo pago · Sin mensualidades</div>
+<button class="cta buy" type="button">Empezar por $349 MXN</button>
+<small><svg aria-hidden="true" width="22" height="24" viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2 22 6v6q0 7-10 12Q2 19 2 12V6Z"/><path d="m7 12 4 4 6-7"/></svg>Garantía de devolución de 30 días</small></div><details class="help"><summary>Preguntas frecuentes</summary><details><summary>¿Puedo empezar si nunca he hecho Pilates?</summary><p>Sí. Primero observa el movimiento y luego inténtalo a tu ritmo.</p></details>
 <details><summary>¿Qué necesito para practicar?</summary><p>Para los ejercicios en el piso te recomendamos un tapete antiderrapante. Para los ejercicios sentada puedes usar una silla firme.</p></details>
-<details><summary>¿Cuántas clases son y cuánto duran?</summary><p>En el video te mostramos seis ejercicios. El número y la duración de las clases están por confirmar.</p></details>
+<details><summary>¿Cuántas clases son y cuánto duran?</summary><p>El número y la duración de las clases están por confirmar.</p></details>
 <details><summary>¿Qué hago si tengo poco tiempo?</summary><p>Empieza con un solo ejercicio. Como las clases están grabadas, puedes hacer una pausa y continuar después.</p></details>
 <details><summary>¿Cómo recibo el curso?</summary><p>El curso y las dos guías son digitales. Antes del lanzamiento confirmaremos cómo entrar al curso y por cuánto tiempo tendrás acceso.</p></details>
 <details><summary>¿Puedo verlo desde mi celular?</summary><p>Sí, puedes ver esta presentación desde el navegador de tu celular y también consultar las guías en PDF.</p></details>
 <details><summary>¿Tengo que pagar cada mes?</summary><p>No. Con un solo pago de $349 MXN recibes el curso en video y las dos guías en PDF.</p></details>
-<details><summary>¿Cómo funciona la garantía de devolución?</summary><p>La garantía es de 30 días. Antes del lanzamiento compartiremos las condiciones y los pasos para solicitar un reembolso.</p></details></details><button class="plain" onclick="n=1;a={};render()">Empezar de nuevo</button><footer><a href="#film">Volver al video ↑</a><div class="links"><button type="button" aria-expanded="false">Datos del proveedor</button><button type="button" aria-expanded="false">Aviso de privacidad</button><button type="button" aria-expanded="false">Cancelaciones</button><button type="button" aria-expanded="false">Términos y condiciones</button><button type="button" aria-expanded="false">Contacto</button></div><p class="info" aria-live="polite"></p><small>Vista previa · Las compras aún no están disponibles</small></footer>
+<details><summary>¿Cómo funciona la garantía de devolución?</summary><p>La garantía es de 30 días. Antes del lanzamiento compartiremos las condiciones y los pasos para solicitar un reembolso.</p></details></details><button class="plain" onclick="n=1;a={};render()">Empezar de nuevo</button><footer><a href="#programa">Volver al programa ↑</a><div class="links"><button type="button" aria-expanded="false">Datos del proveedor</button><button type="button" aria-expanded="false">Aviso de privacidad</button><button type="button" aria-expanded="false">Cancelaciones</button><button type="button" aria-expanded="false">Términos y condiciones</button><button type="button" aria-expanded="false">Contacto</button></div><p class="info" aria-live="polite"></p><small>Vista previa · Las compras aún no están disponibles</small></footer>
 <dialog aria-labelledby="order"><div class="tag">Vista previa de compra</div><h2 id="order">Resumen de tu pedido</h2><div class="lineitem"><img src="img/mx-A1.webp" alt="Pilates en casa +50"><b>Pilates en casa +50</b></div><ul><li>Clases en video paso a paso</li><li>Guía de calentamiento en PDF</li><li>Guía de hábitos en PDF</li></ul><div class="bill">Total <b>$349 MXN</b></div><small>Pago único · Sin mensualidades<br>Garantía de devolución de 30 días</small><div class="unavailable">Los pagos aún no están habilitados</div><button onclick="this.closest('dialog').close()">Volver al programa</button></dialog>
 </div></template>
 <script>
@@ -216,7 +237,7 @@ function back(){do{n--}while(loads[n]);render()}
 function next(){n++;render()}
 function render(){
  clearInterval(timer)
- main.querySelector('video')?.pause()
+
  const q=questions[n],load=loads[n]
  let body=''
  if(q){
@@ -233,7 +254,7 @@ function render(){
  }else if(n===14){
  body='<div class="tag">Encontramos una opción para ti</div><h1>Pilates en casa a tu ritmo</h1>'+photo(12)+'<h2>¿Qué puedes trabajar?</h2><div class="aims"><b>Comodidad al moverte</b><b>Fuerza muscular</b><b>Flexibilidad</b><b>Relajación antes de dormir</b></div><p>✓ Movimientos suaves<br>✓ Sin aparatos especiales<br>✓ En el horario que tú elijas</p>'
  }else{
- body='<div class="promise"><h1>28 días de Pilates en casa para ganar fuerza y moverte con más facilidad</h1><p><b>Pilates en casa +50</b> es un programa para mujeres de 50 años en adelante. Practica a tu ritmo con movimientos suaves, sin aparatos y sin salir de casa.</p>'+photo(0)+'</div>'
+ body='<div class="promise" id="programa"><h1>Recupera fuerza y combate la rigidez después de los 50 con 28 días de Pilates en casa</h1><p><b>Pilates en casa +50</b> es un programa para mujeres de 50 años en adelante. Trabaja piernas, espalda y abdomen para levantarte del sillón, subir escaleras y agacharte con más facilidad. A tu ritmo y sin aparatos.</p>'+photo(0)+'</div>'
  }
  main.innerHTML='<div class="quiz16" data-step="'+n+'"><nav>'+(n>1?'<button class="plain" onclick="back()">← Atrás</button>':'<span></span>')+'<b>'+n+' / 16</b></nav><progress value="'+n+'" max="16" aria-label="Avance"></progress>'+body+(!load&&n!==16&&(!q||q.length===3)?'<button class="cta forward" onclick="next()">'+(n===14?'Sí, eso quiero':'Continuar')+'</button>':'')+'</div>'
  scrollTo(0,0)
@@ -311,18 +332,8 @@ openPage(0)
 
 }
 
- const v=main.querySelector('video'),btn=main.querySelector('.play')
- main.querySelectorAll('.buy').forEach(b=>b.onclick=()=>{v.pause();main.querySelector('dialog').showModal()})
- btn.onclick=start
- v.onplay=()=>btn.hidden=true
- v.onended=()=>{btn.textContent='▶ Volver a ver';btn.hidden=false;main.querySelector('.action').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'center'})}
+ main.querySelectorAll('.buy').forEach(b=>b.onclick=()=>main.querySelector('dialog').showModal())
  main.querySelectorAll('#vsl a[href^="#"]').forEach(link=>link.onclick=e=>{e.preventDefault();main.querySelector(link.hash).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})})
-}
-function start(){
- const v=main.querySelector('video')
- v.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'center'})
- v.controls=true
- v.play().catch(()=>main.querySelector('.play').hidden=false)
 }
 render()
 </script></html>
